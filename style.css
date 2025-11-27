@@ -1,0 +1,80 @@
+.code{
+    background-color: rgb(199,0,4);
+     height: 50px;
+}
+ul{
+
+ display: flex;
+ color: white;
+ padding: 1rem;
+ 
+}
+
+ul{
+gap: 2rem;
+  justify-content: right;
+  list-style: none;
+}
+
+
+.line{
+ background-color:rgb(80, 15, 15);
+  height: 5px;
+}
+
+ .back{
+    background-color: rgb(243, 10, 10);
+     height: 80px; 
+ }
+
+ .back img{
+    height: 20px;
+ }
+
+ .flie img{
+    width: 1600px;
+    height: 600px;
+ }
+
+.image{
+   position: relative;
+}
+.index{
+   position: absolute;
+   z-index: 10px;
+   top: 300px;
+   right:340px;
+   color: white;
+   font-size:xx-large;
+}
+
+.boder{
+   position: relative;
+   bottom: 170px;
+   background-color: white;
+   border-radius: 20px;
+   border: 1px solid wheat;
+   height: 200px;
+   width: 1200px;
+   z-index: 10px;
+   justify-content:right;
+   margin: auto;  
+} 
+
+.boder h1{
+ text-align:center;
+ color: #d2010d;
+ font-size: 24px;
+ font-weight: 900;
+}
+
+.seed{
+   display: flex;
+   z-index: 10px;
+   position: relative;
+   bottom: 290px;
+}
+.filter p{
+   justify-content: center;
+   margin: auto;
+}
